@@ -20,14 +20,20 @@ h6 {
   font-style: normal;
 }
 
+h2 {
+  font-size: 62px;
+}
+
 p {
   font-weight: normal;
+  font-size: 16px;
+  line-height: 25px;
 }
 
 .hero {
   background-color: var(--branding-background-color);
   text-align: center;
-  padding: 170px 20px;
+  padding: 120px 20px 170px 20px;
 }
 
 .hero h1 {
@@ -53,4 +59,33 @@ p {
   color: white;
   font-size: 18px;
   padding: 18px 30px;
+}
+
+.btn-branding-outline {
+  font-size: 18px;
+  padding: 18px 30px;
+  color: var(--branding-color);
+  border: 1px solid var(--branding-color);
+}
+
+.app-description {
+  padding: 115px 60px;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    padding: 85px 15px;
+  }
+
+  .hero h1 {
+    font-size: 65px;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+  .app-description {
+    padding: 0;
+    text-align: center;
+  }
 }
