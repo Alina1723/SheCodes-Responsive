@@ -20,10 +20,6 @@ h6 {
   font-style: normal;
 }
 
-h2 {
-  font-size: 62px;
-}
-
 p {
   font-weight: normal;
   font-size: 16px;
@@ -40,6 +36,10 @@ p {
   font-size: 96px;
 }
 
+.hero h2 {
+  font-size: 62px;
+}
+
 .hero p {
   font-size: 36px;
   font-weight: bold;
@@ -52,6 +52,20 @@ p {
   font-weight: normal;
   font-size: 24px;
   line-height: 2;
+}
+
+.about-page h1 {
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+.about-page h2 {
+  font-size: 18px;
+  font-family: var(--default-font-family);
+}
+
+.about-page-content {
+  margin: 40px;
 }
 
 .btn-branding {
@@ -81,6 +95,11 @@ p {
     font-size: 65px;
   }
 
+  .about-page {
+    text-align: center;
+    padding: 0;
+  }
+
   h2 {
     font-size: 40px;
   }
@@ -88,4 +107,7 @@ p {
     padding: 0;
     text-align: center;
   }
+}
+
+.alina-picture {
 }
