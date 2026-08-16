@@ -97,6 +97,37 @@ p {
   padding: 115px 60px;
 }
 
+.logo {
+  max-height: 40px;
+}
+
+nav {
+  padding: 40px;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  list-style: none;
+  line-height: 45px;
+}
+
+nav a {
+  margin-left: 17px;
+  text-decoration: none;
+  color: #272142;
+}
+
+nav a:hover,
+nav li.active a {
+  color: var(--branding-color);
+  transition: all 150ms ease-in-out;
+}
+
 @media (max-width: 850px) {
   .hero {
     padding: 85px 15px;
@@ -117,5 +148,10 @@ p {
   .app-description {
     padding: 0;
     text-align: center;
+  }
+
+  nav a {
+    font-size: 13px;
+    margin-left: 10px;
   }
 }
