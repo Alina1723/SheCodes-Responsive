@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Alina is a front-end devoloper based in UK (originaly from Estonia) and completed SheCodes bootcamp"
+    />
     <title>Alina Bassova Home page</title>
 
     <link
@@ -37,13 +41,23 @@
   <body>
     <div class="container">
       <nav class="d-flex justify-content-between">
-        <img src="images/logo.png" class="logo d-none d-md-block" alt="" />
-        <img src="images/shecodes.jpg" class="logo d-block d-md-none" alt="" />
+        <img
+          src="images/logo.png"
+          class="logo d-none d-md-block"
+          alt="Alina large logo"
+          title="Home page"
+        />
+        <img
+          src="images/shecodes.jpg"
+          class="logo d-block d-md-none"
+          alt="Alina small logo"
+          title="Home page"
+        />
         <ul>
-          <li class="active"><a href="/">Home</a></li>
-          <li><a href="/about.html">About</a></li>
-          <li><a href="/work.html">Projects</a></li>
-          <li><a href="/contact.html">Contact</a></li>
+          <li class="active"><a href="/" title="Home page">Home</a></li>
+          <li><a href="/about.html" title="About Alina page">About</a></li>
+          <li><a href="/work.html" title="Projects page">Projects</a></li>
+          <li><a href="/contact.html" title="Contact page">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -92,7 +106,7 @@
         <div class="col d-none d-lg-block">
           <img
             src="images/weather.jpg"
-            alt="yogurt dessert"
+            alt="weather app preview"
             class="img-fluid"
           />
         </div>
@@ -102,7 +116,7 @@
         <div class="col d-none d-lg-block">
           <img
             src="images/dictionary.jpg"
-            alt="yogurt dessert"
+            alt="dictionary app preview"
             class="img-fluid"
           />
         </div>
@@ -129,7 +143,12 @@
             <p class="text-muted">Let's work together</p>
           </div>
           <div>
-            <a href="" class="btn btn-branding mt-4">Contact me</a>
+            <a
+              href="/contact.html"
+              class="btn btn-branding mt-4"
+              title="Contact Alina"
+              >Contact me</a
+            >
           </div>
         </div>
         <a href="mailto:alina.vishi@gmail.com" class="email-footer-link mb-4"
@@ -139,17 +158,29 @@
           <a
             href="https://www.instagram.com/alina.bassova/?hl=en"
             target="_blank"
+            title="View Instagram page"
             ><i class="fa-brands fa-instagram"></i></a
           ><a
             href="https://github.com/Alina1723/SheCodes-Responsive"
             target="_blank"
+            title="View GidHub page"
             ><i class="fa-brands fa-square-github"></i></a
           ><a
             href="https://www.linkedin.com/in/alina-bassova-3a532b131/"
             target="_blank"
+            title="View LinkedIn page"
             ><i class="fa-brands fa-linkedin"></i
           ></a>
         </div>
+        <p class="text-center text-muted">
+          This project was coded by Alina, and is
+          <a
+            href="https://github.com/Alina1723/SheCodes-Responsive"
+            target="_blank"
+            >open-sourced</a
+          >
+          ✨
+        </p>
       </footer>
     </div>
   </body>

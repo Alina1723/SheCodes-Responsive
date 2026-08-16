@@ -58,6 +58,11 @@ h4 {
   line-height: 2;
 }
 
+.alina-picture {
+  padding: 30px;
+  border-radius: 25px;
+}
+
 .content h1 {
   font-size: 64px;
   line-height: 1.1;
@@ -103,6 +108,10 @@ h4 {
 
 .logo {
   max-height: 40px;
+}
+
+.logo:hover {
+  cursor: pointer;
 }
 
 nav {
